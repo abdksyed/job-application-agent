@@ -1,0 +1,10 @@
+crewai==1.15.44
+tinyfish==0.11.0
+python-dotenv
+email-validator   # Hunter's MCP tools use email fields
+playwright==1.65.2  # then run: playwright install chromium
+browser-use==1.0.8
+kernel==0.155.0     # cloud browsers (KERNEL_API_KEY)
+requests
+mcp==1.30.0         # browser-use asks for mcp 2.x, but CrewAI needs <2; 1.30 works for both
+# Also needed: LaTeX with pdflatex (MacTeX / TeX Live)

@@ -1,0 +1,88 @@
+% Document class and font size
+\documentclass[a4paper,10pt]{extarticle}
+
+% Packages
+\usepackage[utf8]{inputenc} % For input encoding
+\usepackage{geometry} % For page margins
+\geometry{a4paper, margin=0.4in} % Set paper size and margins
+\usepackage{titlesec} % For section title formatting
+\usepackage{enumitem} % For itemized list formatting
+\usepackage{hyperref} % For hyperlinks
+\hypersetup{hidelinks}
+
+% Formatting
+\setlist{itemsep=0.22em,topsep=0.25em,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}[\titlerule] % Section title format
+\titlespacing*{\section}{0pt}{1.1\baselineskip}{0.7\baselineskip} % Section title spacing
+
+% Begin document
+\begin{document}
+
+% Disable page numbers
+\pagestyle{empty}
+
+% Header
+\noindent
+\textbf{\Large Asha Verma} \hfill Email:
+\href{mailto:asha.verma@example.com}
+{asha.verma@example.com}\\
+AI Engineer $|$ LLM Apps $|$ RAG $|$ Agents \hfill Phone: +91-90000-00000
+
+% Skills Section
+\section*{SKILLS}
+\noindent
+\textbf{Backend and Cloud:} Python, SQL, FastAPI, PostgreSQL, Redis, Docker, AWS (ECS, S3, Lambda), GitHub Actions\\[0.2em]
+\textbf{LLMs and Agents:} OpenAI, Claude, Gemini, LangGraph, CrewAI, MCP Servers, Tool Calling, Structured Outputs\\[0.2em]
+\textbf{RAG and Search:} pgvector, Qdrant, Hybrid Search, BM25, Rerankers, Chunking Strategies, Embedding Models\\[0.2em]
+\textbf{ML and Evals:} PyTorch, scikit-learn, XGBoost, LLM-as-Judge, Golden Datasets, A/B Testing, Langfuse, Prometheus
+
+% Experience Section
+\section*{EXPERIENCE}
+
+\noindent
+\textbf{Nimbus Analytics} \hfill Bangalore, India\\
+\textit{Senior AI Engineer} \hfill Jan 2023 - Present
+\begin{itemize}[leftmargin=0.3in,itemsep=0.22em,topsep=0.25em]
+    \item Built \textbf{InsightBot}, a multi-agent assistant in LangGraph that answers business questions over company data with SQL generation, chart creation, and source-cited answers.
+    \item Designed a hybrid RAG pipeline on pgvector with BM25 and a reranker over \textbf{2M+} support documents, raising answer accuracy from \textbf{71\%} to \textbf{89\%} on a golden dataset.
+    \item Built and deployed two MCP servers that expose internal reporting APIs as tools, used by \textbf{4} internal agent products.
+    \item Set up an evaluation pipeline with LLM-as-Judge, a 500-question golden dataset, and CI checks that block releases when accuracy drops.
+    \item Deployed FastAPI services on AWS ECS with Docker and GitHub Actions, serving \textbf{50K} daily requests at p95 latency under \textbf{2.5s}.
+    \item Cut LLM cost by \textbf{40\%} with prompt caching, smaller models for routing, and response streaming.
+\end{itemize}
+
+\vspace{0.65em}
+
+\noindent
+\textbf{Kirana Commerce} \hfill Pune, India\\
+\textit{Machine Learning Engineer} \hfill Jul 2021 - Dec 2022
+\begin{itemize}[leftmargin=0.3in,itemsep=0.22em,topsep=0.25em]
+    \item Built a demand forecasting model with XGBoost for \textbf{3,000+} grocery stores, reducing stock-outs by \textbf{18\%}.
+    \item Built a product search ranking model with learning-to-rank, increasing search conversion by \textbf{12\%} in an A/B test.
+    \item Created a text classifier for customer support tickets that routes \textbf{80\%} of tickets to the right team without manual review.
+\end{itemize}
+
+\vspace{0.65em}
+
+\noindent
+\textbf{DataPeak Solutions} \hfill Hyderabad, India\\
+\textit{Data Analyst} \hfill Jun 2019 - Jun 2021
+\begin{itemize}[leftmargin=0.3in,itemsep=0.22em,topsep=0.25em]
+    \item Built SQL and Python ETL pipelines and dashboards for retail and banking clients, replacing manual weekly reports.
+    \item Built a customer churn model for a banking client that identified \textbf{65\%} of churners one month in advance.
+\end{itemize}
+
+% Projects Section
+\section*{PROJECTS}
+\noindent
+\begin{itemize}[leftmargin=*,itemsep=0.22em,topsep=0.25em]
+\item \textbf{DocChat}: an open-source PDF question-answering app with citations, built with FastAPI, Qdrant, and Claude (400+ GitHub stars).
+\item \textbf{Eval Kit}: a small Python library for running LLM-as-Judge evals on CSV datasets, with HTML reports.
+\end{itemize}
+
+% Education Section
+\section*{EDUCATION}
+\noindent
+\textbf{Sahyadri Institute of Technology} B.Tech in Computer Science \hfill 2015 - 2019 (CGPA: 8.7) \\
+Final-year project: news article classification with LSTMs
+\end{document}

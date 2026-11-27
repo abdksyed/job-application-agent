@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# generated files
+output/
+job_application_flow.html
+sample_profile/*.pdf
+sample_profile/*.aux
+sample_profile/*.log
+sample_profile/*.out
+
+# python and OS
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store
